@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30",
+ "asOf": "2026-12-08",
  "analysts": {
   "shannon": {
    "name": "ריצ׳רד שאנון",
@@ -103,6 +103,16 @@
     "rating": "Hold",
     "he": "החזק",
     "target": 1010,
+    "date": "2026-10-14",
+    "src": "https://stockanalysis.com/analysts/gerard-cassidy/"
+   }
+  ],
+  "C": [
+   {
+    "a": "cassidy",
+    "rating": "Buy",
+    "he": "קנייה",
+    "target": 135,
     "date": "2026-10-14",
     "src": "https://stockanalysis.com/analysts/gerard-cassidy/"
    }
