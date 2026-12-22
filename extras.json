@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-22",
  "analysts": {
   "shannon": {
    "name": "ריצ׳רד שאנון",
@@ -30,11 +30,11 @@
   "NVDA": [
    {
     "a": "shannon",
-    "rating": "Buy",
-    "he": "קנייה",
-    "target": 245,
-    "date": "2025-08-28",
-    "src": "https://www.benzinga.com/analyst-stock-ratings/analyst/5975f4d735f48b0001d47efe/richard-shannon"
+    "rating": "Hold",
+    "he": "החזק",
+    "target": 180,
+    "date": "2026-11-12",
+    "src": "https://stockanalysis.com/analysts/richard-shannon/"
    }
   ],
   "AVGO": [
@@ -115,6 +115,16 @@
     "target": 135,
     "date": "2026-10-14",
     "src": "https://stockanalysis.com/analysts/gerard-cassidy/"
+   }
+  ],
+  "ADI": [
+   {
+    "a": "prisco",
+    "rating": "Buy",
+    "he": "קנייה",
+    "target": 550,
+    "date": "2026-08-17",
+    "src": "https://stockanalysis.com/analysts/matthew-prisco/"
    }
   ]
  },
